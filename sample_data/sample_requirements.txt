@@ -1,0 +1,48 @@
+Project: FieldServe — Field Service & Inventory Management System
+
+1. Overview
+FieldServe helps a mid-sized appliance repair company manage technicians,
+work orders, customer records, parts inventory, and billing.
+
+2. Functional Requirements
+FR1. Customers can submit a repair request through a web portal or mobile app.
+FR2. Dispatchers shall assign work orders to available technicians based on
+     location and skill set.
+FR3. Technicians must be able to view and update work orders from their
+     mobile devices while in the field, including in areas with no internet
+     connectivity. Changes must sync automatically once connectivity returns.
+FR4. The system shall show dispatchers a live, real-time view of technician
+     status and work order updates as they happen, with no noticeable delay.
+FR5. Technicians can record parts used per job, and inventory counts must
+     update immediately so other technicians always see accurate stock levels.
+FR6. Customers can pay invoices online via credit card or digital wallet.
+FR7. Admins can generate monthly reports on revenue, technician performance,
+     and parts usage.
+FR8. The system should integrate with the company's existing QuickBooks
+     account for accounting.
+FR9. Customers should receive automated SMS/email notifications when a
+     technician is en route and when a job is completed.
+
+3. Non-Functional Requirements
+NFR1. The system must support 500 concurrent technicians and scale to
+      5,000 within two years without major re-architecture.
+NFR2. The mobile app must work fully offline for at least 8 hours of a
+      technician's shift.
+NFR3. All customer and payment data must be handled securely.
+NFR4. The system should be available 99.9% of the time.
+NFR5. The UI should be simple enough for technicians with minimal technical
+      training to use without a manual.
+NFR6. The system should be cost-effective to run, ideally under $500/month
+      in infrastructure costs at launch.
+
+4. Constraints
+- The company currently uses QuickBooks Online for accounting and does not
+  want to switch providers.
+- Technicians use a mix of Android and iOS phones.
+- The project must launch within 4 months.
+- No dedicated DevOps engineer is available after launch; the system must
+  be low-maintenance.
+
+5. Out of Scope
+- Technician payroll and HR management.
+- Customer loyalty / rewards programs.
